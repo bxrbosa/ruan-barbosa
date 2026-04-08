@@ -7,7 +7,7 @@
  
 ## 🧠 Sobre mim
  
-Analista de E-commerce com virada de carreira em andamento rumo a **Dados & Analytics**. Trabalho com gestão de marketplaces, campanhas digitais e controle de estoque — e uso dados do dia a dia para tomar decisões melhores . 😄
+Busco estágio na área de tecnologia — seja em Dados, Analytics, Desenvolvimento ou Produto. Estou em fase de construção de portfólio e aprendizado ativo, com base sólida em lógica de programação, SQL e Python. Busco um ambiente onde eu possa aprender rápido, resolver desafios e contribuir de verdade, usando dados do dia a dia para tomar decisões melhores. 😄
  
 - 📊 Construindo portfólio em dados com base em projetos reais de e-commerce
 - 🛒 Experiência prática com Mercado Livre, Shopee e Amazon
